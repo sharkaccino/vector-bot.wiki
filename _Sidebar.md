@@ -4,4 +4,6 @@
 
 ## For Developers
 
-- [Commands](commands)
+**Commands**
+- [Metadata](command-metadata)
+- [Flags](command-flags)
