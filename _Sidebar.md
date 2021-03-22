@@ -7,6 +7,8 @@
 ## For Developers
 
 **Introduction**
+- [Discord Server Creation](create-a-discord-server-for-testing)
+- [Bot Registration](discord-bot-registration)
 - [Environment Setup](dev-environment-set-up)
 
 **Classes**
