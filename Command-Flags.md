@@ -31,3 +31,6 @@ Allows this command to be loaded during modes 1 and 2
 
 # `PERMS_REQUIRED`
 Requires the user to have a permission group (inherited or otherwise) that allows usage of this command. **If this flag is omitted, this command will be public.**
+
+# `NO_TYPER`
+Ensures the bot will not start typing in the channel when this command is issued.
