@@ -1,4 +1,4 @@
-## For Server Admins
+## For Server Managers
 
 **Introduction**
 - [Get Vector]()
