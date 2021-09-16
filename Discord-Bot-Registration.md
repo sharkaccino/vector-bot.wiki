@@ -1,4 +1,4 @@
-Your bot will need a token to be able to log into Discord.
+Your bot will need a token to be able to log in and use Discord's API.
 
 ### 1. Head to [Discord's Developer Portal](https://discord.com/developers/applications/) and create an application.
 You can give it any name and icon you want, it's not important.
