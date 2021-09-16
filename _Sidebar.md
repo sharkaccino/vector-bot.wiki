@@ -1,10 +1,10 @@
-## For Server Managers
+## **For Server Managers**
 
 **Introduction**
 - [Get Vector]()
 - [Vector Config]()
 
-## For Developers
+## **For Developers**
 
 **Introduction**
 - [Discord Server Creation](create-a-discord-server-for-testing)
