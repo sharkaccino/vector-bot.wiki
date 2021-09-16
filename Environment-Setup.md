@@ -3,7 +3,7 @@
 - All file extensions enabled in your file browser of choice.
 - Your own Discord server and bot token for testing.
 
-# Environment Set Up
+# Environment Setup
 1. Make a fork of this repository, and then clone that fork to whatever device you're planning to work on.
 
 2. Open a terminal/command prompt and navigate to your folder with the cloned files.
