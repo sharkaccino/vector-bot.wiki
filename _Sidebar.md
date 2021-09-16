@@ -1,10 +1,14 @@
-## **For Server Managers**
+<div align="center">
+  <h2>For Server Managers</h2>
+</div>
 
 **Introduction**
 - [Get Vector]()
 - [Vector Config]()
 
-## **For Developers**
+<div align="center">
+  <h2>For Developers</h2>
+</div>
 
 **Introduction**
 - [Discord Server Creation](create-a-discord-server-for-testing)
