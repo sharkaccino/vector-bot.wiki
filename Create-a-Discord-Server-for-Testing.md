@@ -1,6 +1,3 @@
-You will need your own server to test your fork of the bot. In your server, you will need **at least** 2 text channels:
+This is pretty simple, really. You will need your own server to test your fork of the bot. In your server, you will need **at least** 1 text channel, which is a "cache" channel for the bot to freely upload files to. This is the **absolute** bare minimum to get the bot running. Apart from that, you'll probably also want to create a text channel to issue commands in.
 
-1. A regular channel to issue bot commands in.
-2. A "cache" channel for the bot to upload files to.
-
-This is the **absolute** bare minimum to get the bot running. You can create additional channels for logging if needed. See the config reference for details.
+You can create additional channels for logging, if needed. See the config reference for details.
