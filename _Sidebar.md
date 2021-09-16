@@ -3,8 +3,8 @@
 </div>
 
 **Introduction**
-- [Get Vector]()
-- [Vector Config]()
+- [Get Vector](get-vector)
+- [Vector Config](configuring-vector-for-your-server)
 
 <div align="center">
   <h2>For Developers</h2>
