@@ -5,13 +5,6 @@ The base name of this command.
 | :-: | -- |
 | ❌ | `string` |
 
-# `aliases`
-Alternate names for this command.
-
-| Optional | Accepted Value(s) | Default Value |
-| :-: | -- | -- |
-| ✔️ | `string[]` | `[]` |
-
 # `description`
 Description data.
 
@@ -48,7 +41,7 @@ A list of guilds this command can be used in. Leaving this empty or undefined wi
 | ✔️ | `string[]` | `[]`|
 
 # `image`
-An image to be shown as the thumbnail when the command is viewed through `!help`. Must be a complete filename from the `./assets/img` directory.
+An image to be shown as the thumbnail when the command is viewed through `!help`. Must be a complete filename from the `./assets/image` directory.
 
 | Optional | Accepted Value(s) | Default Value |
 | :-: | -- | -- |
@@ -60,10 +53,3 @@ Allow usage of this command in DMs (Direct Messages).
 | Optional | Accepted Value(s) | Default Value |
 | :-: | -- | -- |
 | ✔️ | `boolean` | `true` |
-
-# `flags`
-A list of modifier flags for this command. See the flags page for a list of valid flags and their explanations.
-
-| Optional | Accepted Value(s) | Default Value |
-| :-: | -- | -- |
-| ✔️ | `string[]` | `[]` |
