@@ -1,4 +1,4 @@
-# `m`
+# `message`
 [`Discord.Message`](https://discord.js.org/#/docs/main/stable/class/Message) The original input message.
 
 # `args`
