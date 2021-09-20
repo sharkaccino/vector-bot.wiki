@@ -21,7 +21,6 @@
 
 **Commands**
 - [Metadata](command-metadata)
-- [Flags](command-flags)
 - [Function Parameters](command-function-parameters)
 
 **Core Modules**
